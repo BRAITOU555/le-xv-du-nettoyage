@@ -1,0 +1,7 @@
+/* Bloc de navigation par besoin, sans JavaScript. */
+.xv-parcours{margin:0 auto;padding:24px 20px 32px;width:min(100%,1150px);box-sizing:border-box;color:#202322}
+.xv-parcours .xv-parcours-inner{background:#f5f6ef;border:1px solid #d6dac8;border-radius:16px;padding:18px 20px}
+.xv-parcours h2{color:#202322;font-size:clamp(1.12rem,2.3vw,1.42rem);margin:0 0 .65rem}
+.xv-parcours ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.45rem 1rem}
+.xv-parcours a{display:inline-block;padding:.38rem 0;color:#243719;font-weight:650;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.xv-parcours a:focus-visible{outline:2px solid #243719;outline-offset:3px}
