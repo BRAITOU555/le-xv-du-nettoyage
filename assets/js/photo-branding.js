@@ -42,7 +42,11 @@
   "tri-des-objets": "Mains gantées qui trient des livres et des objets dans des cartons",
   "echange-a-entree-logement-devis-apres-deces": "Deux personnes échangent à l’entrée d’une maison",
   "piece-vide-parquet-apres-nettoyage-deces": "Pièce vide et lumineuse avec parquet, tapis et fenêtre ouverte",
-  "preparation-gants-nettoyage-apres-deces": "Personne en combinaison qui ajuste ses gants avant une intervention"
+  "preparation-gants-nettoyage-apres-deces": "Personne en combinaison qui ajuste ses gants avant une intervention",
+  "tri-affaires-chambre-sous-combles-diogene": "Deux personnes en combinaison trient des affaires dans une chambre sous les combles",
+  "cartons-tri-hall-immeuble-diogene": "Cartons empilés dans un hall, avec des intervenants près de la porte",
+  "nettoyage-autour-toilettes-logement-insalubre": "Une personne en combinaison nettoie le sol autour des toilettes",
+  "reperage-affaires-a-conserver-apres-deces": "Trois personnes examinent ensemble une boîte d’objets dans un salon"
 };
   const logo = '/assets/images/le-xv-du-nettoyage-logo-240.webp';
   const styles = document.createElement('style');
