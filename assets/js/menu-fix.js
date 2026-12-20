@@ -18,3 +18,10 @@
   });
   window.addEventListener('hashchange', close);
 })();
+
+/* Shared editorial photo presentation. */
+{
+  const script = document.createElement("script");
+  script.src = "/assets/js/photo-branding.js";
+  document.head.append(script);
+}
