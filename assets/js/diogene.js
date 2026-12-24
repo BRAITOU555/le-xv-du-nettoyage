@@ -77,10 +77,10 @@
       root.querySelectorAll('.dg-tabs button').forEach(x => x.setAttribute('aria-selected', x === b));
       vis.classList.add('sw');
       setTimeout(() => {
-        const url = `url("${base}avant-apres-${r.img}.webp")`;
+        const url = `url("${base}${b.dataset.image || "avant-apres-" + r.img + ".webp"}")`;
         ba.style.setProperty('--ar', r.ar); ba.style.setProperty('--bs', r.bs); ba.style.setProperty('--py', r.py);
         ba.querySelectorAll('.ly').forEach(l => l.style.backgroundImage = url);
-        ba.setAttribute('aria-label', 'Avant et après : ' + b.textContent);
+        ba.setAttribute('aria-label', b.dataset.description || ('Avant et après : ' + b.textContent));
         input.value = 50; setP(ba, 50);
         vis.classList.remove('sw');
       }, reduce ? 0 : 320);
